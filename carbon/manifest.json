@@ -1,0 +1,61 @@
+{
+  "netuid": 116,
+  "uid": 334,
+  "updated_utc": "2026-12-26T14:02:34Z",
+  "models": [
+    {
+      "kit": "C1_BUSBAR",
+      "sha256": "ca430f2f16e698adc6454937b00809b0e2b2ca1bc1c88aa0d826f520b33bda74",
+      "bytes": 166787,
+      "commit": "3de5f1425a5c"
+    },
+    {
+      "kit": "C2_COLDPLATE",
+      "sha256": "19d791bd6ac4de5418e40dac336a60aaf08dd68f70b94d293ebcaec6ea2ef535",
+      "bytes": 168617,
+      "commit": "d22c1cceb582"
+    },
+    {
+      "kit": "C3_IMPELLER",
+      "sha256": "2108277a76e5885d46c5ba26ed223537c9514f4652272eb06aabed17394ca719",
+      "bytes": 129128,
+      "commit": "0bf13fbc4db9"
+    },
+    {
+      "kit": "C4_MOTOR_1_13",
+      "sha256": "56dbe4778f55cf743800cbbf1ef47c38783e111457c745246a5b4a9fe0281fa6",
+      "bytes": 256861,
+      "commit": "71ad04e133a8"
+    },
+    {
+      "kit": "C5_FLANGE",
+      "sha256": "7f03ebce9db70109dd0d3978844e29057450fc7aafe8c5ee3ac544765bc0f99a",
+      "bytes": 129231,
+      "commit": "fc99f544925f"
+    },
+    {
+      "kit": "C6_CYCLOIDAL",
+      "sha256": "8b0b6a302f1b3559d394efb6796c032b88e520a650ec199d14877377dffd44da",
+      "bytes": 166925,
+      "commit": "59c9ec1e1b79"
+    },
+    {
+      "kit": "C7_WARPAGE",
+      "sha256": "b09aeb4fcc96fe3fe66f90472fec733f945ef3fc41dc826f02c12edd8ee056be",
+      "bytes": 143132,
+      "commit": "e194efc829b5"
+    },
+    {
+      "kit": "C8_BEARING",
+      "sha256": "717ca215933700ecdc7599715b4741b78507022c13f1c51ae9be5989ae2272e4",
+      "bytes": 173793,
+      "commit": "4701c993fd7a"
+    },
+    {
+      "kit": "C9_MANIFOLD",
+      "sha256": "3d845f3aa485105bef31bee1fa165e3c77368c0bcf1e816e75fc9a69a9001df9",
+      "bytes": 182747,
+      "commit": "7fc0d79c3c67"
+    }
+  ]
+}
